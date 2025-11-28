@@ -221,7 +221,8 @@
           "Hangfire.SqlServer": "[1.0.0, )",
           "Microsoft.CodeAnalysis.NetAnalyzers": "[8.0.0, )",
           "Microsoft.NETFramework.ReferenceAssemblies": "[1.0.3, )",
-          "Microsoft.SourceLink.GitHub": "[8.0.0, )"
+          "Microsoft.SourceLink.GitHub": "[8.0.0, )",
+          "Newtonsoft.Json": "[13.0.1, )"
         }
       }
     }

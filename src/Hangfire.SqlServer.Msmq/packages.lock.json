@@ -27,6 +27,12 @@
           "Microsoft.SourceLink.Common": "8.0.0"
         }
       },
+      "Newtonsoft.Json": {
+        "type": "Direct",
+        "requested": "[13.0.1, )",
+        "resolved": "13.0.1",
+        "contentHash": "ppPFpBcvxdsfUonNcvITKqLl3bqxWbDCZIzDWHzjpdAHRFfZe0Dw9HmA0+za13IdyrgJwpkDTDA9fHaxOrt20A=="
+      },
       "CronExpressionDescriptor": {
         "type": "Transitive",
         "resolved": "1.21.0",
@@ -74,11 +80,6 @@
         "type": "Transitive",
         "resolved": "1.0.1",
         "contentHash": "N1bmYqxItSwixZ72KJ/V4e3mEnIO5AtMcmjtilqe+Ulp4GpSje9DP+1Cv4j01s3uG4h7P4G1axUEODL1yWB5Og=="
-      },
-      "Newtonsoft.Json": {
-        "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "AuSDf0kpGGLSvFmj1Zia8BxTeUCdQ6lB8lWUZRYVXRnAQLmiEGmoP0M+9KHwJNqBW2FiFwSG8Jkz3G7tS6k7MQ=="
       },
       "Owin": {
         "type": "Transitive",
